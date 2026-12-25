@@ -11,6 +11,8 @@ class IcyCreamy extends FlxSprite
 	{
 		super();
 		loadGraphic("assets/images/icycreamy-3.png");
+		// scale *= Main.SCRATCH_SCALEFACTOR;
+		updateHitbox();
 		screenCenter();
 	}
 

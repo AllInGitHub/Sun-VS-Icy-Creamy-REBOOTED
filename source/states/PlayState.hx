@@ -33,9 +33,9 @@ class PlayState extends FlxState
 	{
 		super.update(elapsed);
 	}
-
 	public var subMenu(get, set):Int;
 	public var subMenuClass(get, never):Class<FlxSubState>;
+
 
 	@:noCompletion
 	private function get_subMenu():Int

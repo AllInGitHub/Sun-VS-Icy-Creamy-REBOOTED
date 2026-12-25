@@ -33,6 +33,10 @@ class Music
 				FlxG.log.error('File "assets/music/$musicFile.json" exists but cannot be parsed correctly!');
 				#end
 				trace('File "assets/music/$musicFile.json" exists but cannot be parsed correctly!');
+				data = {
+					volume: 1.0,
+					loopPoint: 0.0
+				};
 				return;
 			}
 		}

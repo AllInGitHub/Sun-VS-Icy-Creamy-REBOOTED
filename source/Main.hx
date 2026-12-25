@@ -5,6 +5,10 @@ import openfl.display.Sprite;
 
 class Main extends Sprite
 {
+	// Constants
+	public static final SCRATCH_SCALEFACTOR:Float = /*0.5*/ 2.0;
+
+	// Main Entry Point
 	public function new()
 	{
 		super();
